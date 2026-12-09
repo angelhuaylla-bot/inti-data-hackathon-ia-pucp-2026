@@ -26,3 +26,5 @@ dist/
 # Claves y entorno
 .env
 kaggle.json
+.vercel
+.env*

@@ -14,7 +14,17 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Modelos y bundles generados en Kaggle
+*.pt
+*.onnx
+*.zip
 
 # Claves y entorno
 .env
 kaggle.json
+.vercel
+.env*

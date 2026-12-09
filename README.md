@@ -5,7 +5,7 @@ Solución para el reto de Hackathon IA PUCP 2026. El entrenamiento consume `trai
 ## Flujo
 
 1. Ejecutar `notebooks/01_limpieza_y_normalizacion.ipynb` para generar los archivos limpios.
-2. Ejecutar `notebooks/02_modelo_unet_3_niveles_5_semillas.ipynb` en Kaggle con los archivos limpios y `sample_submission.csv`.
+2. Ejecutar `notebooks/starter-notebook-hackathon-con-mejoras-en-los-mod.ipynb` en Kaggle con los archivos limpios y `sample_submission.csv`.
 3. Descargar `inti-modelo-onnx.zip` desde el notebook y cargarlo junto con `test_limpio.npz` y `sample_submission.csv` en la app.
 4. La interfaz exporta un CSV con el esquema de `sample_submission.csv`.
 

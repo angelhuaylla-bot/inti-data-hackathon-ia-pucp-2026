@@ -12,4 +12,4 @@ Los cinco pesos de U-Net se promedian. Luego se mezcla ese promedio con el CNN u
 
 ## App
 
-El notebook exporta seis modelos ONNX y un manifest en `inti-modelo-onnx.zip`. La interfaz web acepta ese bundle, `test_limpio.npz` y `sample_submission.csv`; ejecuta inferencia en el navegador y conserva las filas/IDs de la plantilla Kaggle.
+El notebook `notebooks/starter-notebook-hackathon-con-mejoras-en-los-mod.ipynb` exporta seis modelos ONNX y un manifest en `inti-modelo-onnx.zip`. La interfaz web acepta ese bundle, `test_limpio.npz` y `sample_submission.csv`; ejecuta inferencia en el navegador y conserva las filas/IDs de la plantilla Kaggle.
